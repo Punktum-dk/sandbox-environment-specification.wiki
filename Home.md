@@ -13,4 +13,4 @@
 | EPP Specification revision | [2.14](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/2.14) | [2.14](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/2.14) |
 | RP Service version | 2.3.2       | 2.3.2         |
 | RP Specification revision | [1.00](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.00) | [1.00](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.00) |
-| Domain Application Processor | N/A       | 4.5.0         |
+| Domain Application Processor | N/A       | 4.6.0         |
