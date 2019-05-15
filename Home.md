@@ -5,7 +5,7 @@
 |                 | Production    | Sandbox       |
 | --------------- | ------------- | ------------- |
 | DAS Service version | 1.4.0         | 1.4.0         |
-| DAS Specification revision | [1.14](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.14) | [1.14](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.14) |
+| DAS Specification revision | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) |
 | DSU Service version | 2.2.1         | 2.2.1         |
 | DSU Specification revision | [1.5](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/1.5) | [1.5](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/1.5) |
 | EPP Service version | 3.2.0       | 3.2.1         |
