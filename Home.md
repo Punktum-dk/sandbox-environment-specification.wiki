@@ -12,5 +12,5 @@
 | EPP XSD revision    | [2.6](https://github.com/DK-Hostmaster/epp-xsd-files/releases/tag/2.6) | [2.6](https://github.com/DK-Hostmaster/epp-xsd-files/releases/tag/2.6) |
 | EPP Specification revision | [3.3](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/3.3) | [3.3](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/3.3) |
 | RP Service version | 2.3.2       | 2.3.2         |
-| RP Specification revision | [1.00](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.00) | [1.00](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.00) |
+| RP Specification revision | [1.0](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.0) | [1.0](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.0) |
 | Domain Application Processor | N/A       | 4.6.0         |
