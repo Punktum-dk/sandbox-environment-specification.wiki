@@ -16,3 +16,4 @@
 | Domain Application Processor | N/A       | 4.6.0         |
 | WHOIS Service version | 4.0.0       | 4.0.0         |
 | WHOIS Specification revision | [3.0](https://github.com/DK-Hostmaster/whois-service-specification/releases/tag/3.0) | [3.0](https://github.com/DK-Hostmaster/whois-service-specification/releases/tag/3.0) |
+| SB Service version | 4.24.2 | N/A |
