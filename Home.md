@@ -11,7 +11,7 @@
 | DSU Specification revision | [1.5](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/1.5) | [1.5](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/1.5) |
 | EPP Service version | 3.3.3       | 3.3.3         |
 | EPP XSD revision    | [2.6](https://github.com/DK-Hostmaster/epp-xsd-files/releases/tag/2.6) | [2.6](https://github.com/DK-Hostmaster/epp-xsd-files/releases/tag/2.6) |
-| EPP Specification revision | [3.3](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/3.3) | [3.3](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/3.3) |
+| EPP Specification revision | [3.4](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/3.4) | [3.4](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/3.4) |
 | RP Service version | 2.3.2       | 2.3.2         |
 | RP Specification revision | [1.0](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.0) | [1.0](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.0) |
 | SB Service version | 4.24.2 | N/A |
