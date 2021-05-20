@@ -2,20 +2,21 @@
 
 ## Service Deployment
 
-|                 | Production    | Sandbox       |
-| --------------- | ------------- | ------------- |
-| DAS Service version | 1.4.0         | 1.4.0         |
-| DAS Specification revision | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) |
-| _Domain Application Processor_ | N/A       | 4.7.1-245         |
-| _ECDS_ | N/A       | 0.31.6 |
-| _Simulator_ | N/A       | 0.21.0 |
-| DSU Service version | 2.2.1         | 2.2.1         |
-| DSU Specification revision | [1.5](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/1.5) | [1.5](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/1.5) |
-| EPP Service version | 3.5.1       | 4.0.0 beta 29 |
-| EPP XSD revision    | [3.0](https://github.com/DK-Hostmaster/epp-xsd-files/releases/tag/3.0) | [4.3](https://github.com/DK-Hostmaster/epp-xsd-files/releases/tag/4.3) |
-| EPP Specification revision | [3.9](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/3.9) | [4.0](https://github.com/DK-Hostmaster/epp-service-specification) _draft_ |
-| RP Service version | 2.7.0       | 3.0.0 beta 18         |
-| RP Specification revision | [1.0](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.0) | [1.0](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.0) |
-| SB Service version | 4.26.2 | N/A |
-| WHOIS Service version | 4.0.2       | 4.0.2         |
-| WHOIS Specification revision | [3.3](https://github.com/DK-Hostmaster/whois-service-specification/releases/tag/3.3) | [3.3](https://github.com/DK-Hostmaster/whois-service-specification/releases/tag/3.3) |
+|                                | Production                                                                           | Sandbox                                                                              |
+| ------------------------------ | ------------------------------------------------------------------------------------ | -----------------------------------------------------------------------------------  |
+| DAS Service version            | 1.4.0                                                                                | 1.4.0                                                                                |
+| DAS Specification revision     | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) |
+| _Domain Application Processor_ | N/A                                                                                  | 5.0.0 beta 14                                                                        |
+| _ECDS_                         | N/A                                                                                  | 0.32.0                                                                               |
+| _PAPI_                         | N/A                                                                                  | 2.0.0 beta 18                                                                        |
+| _Simulator_                    | N/A                                                                                  | 0.24.0                                                                               |
+| DSU Service version            | 2.2.1                                                                                | 2.2.1                                                                                |
+| DSU Specification revision     | [1.5](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/1.5)   | [1.5](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/1.5)   |
+| EPP Service version            | 3.5.1                                                                                | 4.0.0 beta 29                                                                        |
+| EPP XSD revision               | [3.0](https://github.com/DK-Hostmaster/epp-xsd-files/releases/tag/3.0)               | [4.3](https://github.com/DK-Hostmaster/epp-xsd-files/releases/tag/4.3)               |
+| EPP Specification revision     | [3.9](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/3.9)   | [4.0](https://github.com/DK-Hostmaster/epp-service-specification) _draft_            |
+| RP Service version             | 2.7.0                                                                                | 3.0.0 beta 36                                                                        |
+| RP Specification revision      | [1.0](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.0)    | [1.0](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.0)    |
+| SB Service version             | 4.26.2                                                                               | N/A                                                                                  |
+| WHOIS Service version          | 4.0.2                                                                                | 4.0.2                                                                                |
+| WHOIS Specification revision   | [3.3](https://github.com/DK-Hostmaster/whois-service-specification/releases/tag/3.3) | [3.3](https://github.com/DK-Hostmaster/whois-service-specification/releases/tag/3.3) |
