@@ -7,7 +7,7 @@
 | DAS Service version            | 1.4.0                                                                                | 1.4.0                                                                                |
 | DAS Specification revision     | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) |
 | _Domain Application Processor_ | N/A                                                                                  | 5.0.0 beta 14                                                                        |
-| _ECDS_                         | N/A                                                                                  | 0.32.0                                                                               |
+| _ECDS_                         | N/A                                                                                  | 0.34.1                                                                               |
 | _PAPI_                         | N/A                                                                                  | 2.0.0 beta 18                                                                        |
 | _Simulator_                    | N/A                                                                                  | 0.28.1                                                                               |
 | DSU Service version            | 2.2.1                                                                                | 2.2.1                                                                                |
