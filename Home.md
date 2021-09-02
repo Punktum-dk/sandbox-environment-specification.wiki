@@ -10,8 +10,8 @@
 | _ECDS_                         | N/A                                                                                  | 0.34.1                                                                               |
 | _PAPI_                         | N/A                                                                                  | 2.0.0 beta 29                                                                        |
 | _Simulator_                    | N/A                                                                                  | 0.28.1                                                                               |
-| DSU Service version            | 2.2.1                                                                                | 2.2.1                                                                                |
-| DSU Specification revision     | [1.5](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/1.5)   | [1.5](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/1.5)   |
+| DSU Service version            | 2.2.1                                                                                | 3.0.0 beta 2                                                                               |
+| DSU Specification revision     | [1.5](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/1.5)   | [2.0](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/2.0)   |
 | EPP Service version            | 3.5.1                                                                                | 4.0.0 beta 30                                                                        |
 | EPP XSD revision               | [3.0](https://github.com/DK-Hostmaster/epp-xsd-files/releases/tag/3.0)               | [4.3](https://github.com/DK-Hostmaster/epp-xsd-files/releases/tag/4.3)               |
 | EPP Specification revision     | [3.9](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/3.9)   | [4.0](https://github.com/DK-Hostmaster/epp-service-specification) _draft_            |
