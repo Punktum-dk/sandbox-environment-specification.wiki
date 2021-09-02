@@ -18,5 +18,5 @@
 | RP Service version             | 2.7.0                                                                                | 3.0.0 beta 57                                                                        |
 | RP Specification revision      | [1.0](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.0)    | [1.0](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.0)    |
 | SB Service version             | 4.26.2                                                                               | N/A                                                                                  |
-| WHOIS Service version          | 4.0.2                                                                                | 4.0.2                                                                                |
-| WHOIS Specification revision   | [3.3](https://github.com/DK-Hostmaster/whois-service-specification/releases/tag/3.3) | [3.3](https://github.com/DK-Hostmaster/whois-service-specification/releases/tag/3.3) |
+| WHOIS Service version          | 4.0.2                                                                                | 5.0.0 beta 2                                                                                |
+| WHOIS Specification revision   | [3.3](https://github.com/DK-Hostmaster/whois-service-specification/releases/tag/3.3) | [3.3](https://github.com/DK-Hostmaster/whois-service-specification/releases/tag/4.0) |
