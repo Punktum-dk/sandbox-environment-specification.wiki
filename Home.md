@@ -4,8 +4,8 @@
 
 |                                | Production                                                                           | Sandbox                                                                              |
 | ------------------------------ | ------------------------------------------------------------------------------------ | -----------------------------------------------------------------------------------  |
-| DAS Service version            | 1.4.0                                                                                | 1.4.0                                                                                |
-| DAS Specification revision     | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) |
+| DAS Service version            | 1.4.0                                                                                | 2.0.0 beta 1                                                                               |
+| DAS Specification revision     | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) | [2.0](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/2.0) |
 | _Domain Application Processor_ | N/A                                                                                  | 5.0.0 beta 14                                                                        |
 | _ECDS_                         | N/A                                                                                  | 0.34.1                                                                               |
 | _PAPI_                         | N/A                                                                                  | 2.0.0 beta 29                                                                        |
