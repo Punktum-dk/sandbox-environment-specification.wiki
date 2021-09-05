@@ -1,5 +1,7 @@
 # DK Hostmaster Sandbox Environment Wiki
 
+This Wiki is aimed at documenting the sandbox environment offered by DK Hostmaster, the environment is aimed at supporting developers in regard to integration and client development activities.
+
 ## Service Deployment
 
 |                                | Production                                                                           | Sandbox                                                                              |
