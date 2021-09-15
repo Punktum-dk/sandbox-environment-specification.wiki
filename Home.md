@@ -10,7 +10,7 @@ This Wiki is aimed at documenting the sandbox environment offered by DK Hostmast
 | DAS Specification revision     | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) | [2.0](https://github.com/DK-Hostmaster/das-service-specification/tree/2.0) |
 | _Domain Application Processor_ | N/A                                                                                  | 5.0.0 _beta 14_ |
 | _ECDS_                         | N/A                                                                                  | 0.34.1 |
-| _PAPI_                         | N/A                                                                                  | 2.0.0 _beta 32_ |
+| _PAPI_                         | N/A                                                                                  | 2.0.0 _beta 38_ |
 | _Simulator_                    | N/A                                                                                  | 0.28.1 |
 | DSU Service version            | 2.2.1                                                                                | [3.0.0](https://github.com/DK-Hostmaster/dsu-service-specification/wiki/Release-Notes#release-300-of-the-dsu-service) _beta 2_ |
 | DSU Specification revision     | [1.5](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/1.5)   | [3.0](https://github.com/DK-Hostmaster/dsu-service-specification/tree/3.0) |
