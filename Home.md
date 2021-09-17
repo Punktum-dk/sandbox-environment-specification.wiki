@@ -18,7 +18,7 @@ This Wiki is aimed at documenting the sandbox environment offered by DK Hostmast
 | EPP XSD revision               | [3.0](https://github.com/DK-Hostmaster/epp-xsd-files/releases/tag/3.0)               | [4.3](https://github.com/DK-Hostmaster/epp-xsd-files/tree/4.3) |
 | EPP Specification revision     | [3.9](https://github.com/DK-Hostmaster/epp-service-specification/releases/tag/3.9)   | [4.0](https://github.com/DK-Hostmaster/epp-service-specification) _draft_ |
 | NSU Service version            | 1.0.7                                                                                | N/A |
-| NSU Specification revision     | 1.1                                                                                  | [2.0](https://github.com/DK-Hostmaster/nsu-service-specification) _draft_ |
+| NSU Specification revision     | [1.0](https://github.com/DK-Hostmaster/nsu-service-specification/tree/1.0)           | [2.0](https://github.com/DK-Hostmaster/nsu-service-specification/tree/2.0) |
 | RP Service version             | 2.7.0                                                                                | [3.0.0](https://github.com/DK-Hostmaster/rp-service-specification/wiki/Release-Notes#release-300-of-the-registrar-portal-service-rp) _beta 68_ |
 | RP Specification revision      | [1.0](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.0)    | [3.0](https://github.com/DK-Hostmaster/rp-service-specification) _draft_ |
 | SB Service version             | 4.26.2                                                                               | N/A |
