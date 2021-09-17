@@ -20,6 +20,6 @@ This Wiki is aimed at documenting the sandbox environment offered by DK Hostmast
 | RP Service version             | 2.7.0                                                                                | [3.0.0](https://github.com/DK-Hostmaster/rp-service-specification/wiki/Release-Notes#release-300-of-the-registrar-portal-service-rp) _beta 63_ |
 | RP Specification revision      | [1.0](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.0)    | [3.0](https://github.com/DK-Hostmaster/rp-service-specification) _draft_ |
 | SB Service version             | 4.26.2                                                                               | N/A |
-| SB Specification revision      | N/A                                                                                  | [5.0](https://github.com/DK-Hostmaster/rp-service-specification) _draft_ |
+| SB Specification revision      | N/A                                                                                  | [5.0](https://github.com/DK-Hostmaster/sb-service-specification) _draft_ |
 | WHOIS Service version          | 4.0.2                                                                                | [5.0.0](https://github.com/DK-Hostmaster/whois-service-specification/wiki/Release-Notes#release-500-of-the-whois-service) _beta 2_ |
 | WHOIS Specification revision   | [3.3](https://github.com/DK-Hostmaster/whois-service-specification/releases/tag/3.3) | [5.0](https://github.com/DK-Hostmaster/whois-service-specification/tree/5.0) |
