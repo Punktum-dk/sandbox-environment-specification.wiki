@@ -25,5 +25,5 @@ This Wiki is aimed at documenting the sandbox environment offered by DK Hostmast
 | SB Specification revision      | [5.0](https://github.com/DK-Hostmaster/sb-service-specification/tree/5.0)                                                            | N/A |
 | WHOIS Service version          | [5.0.1](https://github.com/DK-Hostmaster/whois-service-specification/wiki/Release-Notes#release-501-of-the-whois-service)            | [5.0.1](https://github.com/DK-Hostmaster/whois-service-specification/wiki/Release-Notes#release-501-of-the-whois-service) |
 | WHOIS Specification revision   | [5.0](https://github.com/DK-Hostmaster/whois-service-specification/tree/5.0)                                                         | [5.0](https://github.com/DK-Hostmaster/whois-service-specification/tree/5.0) |
-| WHOIS API Service version      | [4.0.0](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-400-of-the-epp-service)         | N/A |
+| WHOIS API Service version      | [4.0.0](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-400-of-the-whois-api-service)   | N/A |
 | WHOIS API Service revision     | [4.1](https://github.com/DK-Hostmaster/whois-rest-service-specification/tree/4.1)                                                    | N/A |
