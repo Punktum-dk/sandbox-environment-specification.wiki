@@ -28,4 +28,4 @@ This Wiki is aimed at documenting the sandbox environment offered by DK Hostmast
 | WHOIS API Service version      | [4.0.0](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-400-of-the-whois-api-service)   | [4.0.0](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-400-of-the-whois-api-service) |
 | WHOIS API Service revision     | [4.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/tree/4.2)                                                    | [4.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/tree/4.2) |
 
-:arrow_heading_down: indicates an instance is falling behind
+:arrow_heading_down: indicates a service/component version is falling behind
