@@ -10,7 +10,7 @@ This Wiki is aimed at documenting the sandbox environment offered by DK Hostmast
 | DAS Specification revision     | [2.0](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/2.0)                                                   | [2.0](https://github.com/DK-Hostmaster/das-service-specification/tree/2.0) |
 | _Domain Application Processor_ | 5.0.2                                                                                                                                | 5.0.2 |
 | _ECDS_                         | 0.35.0                                                                                                                               | 0.35.0 |
-| _PAPI_                         | 2.0.0                                                                                                                                | 2.0.0 |
+| _PAPI_                         | 2.0.1                                                                                                                                | 2.0.0 :arrow_heading_down: |
 | _Simulator_                    | 0.29.0                                                                                                                               | 0.29.0 |
 | DSU Service version            | [3.0.1](https://github.com/DK-Hostmaster/dsu-service-specification/wiki/Release-Notes#release-301-of-the-dsu-service)                | [3.0.1](https://github.com/DK-Hostmaster/dsu-service-specification/wiki/Release-Notes#release-301-of-the-dsu-service) |
 | DSU Specification revision     | [3.0](https://github.com/DK-Hostmaster/dsu-service-specification/releases/tag/3.0)                                                   | [3.0](https://github.com/DK-Hostmaster/dsu-service-specification/tree/3.0) |
@@ -27,3 +27,5 @@ This Wiki is aimed at documenting the sandbox environment offered by DK Hostmast
 | WHOIS Specification revision   | [5.0](https://github.com/DK-Hostmaster/whois-service-specification/tree/5.0)                                                         | [5.0](https://github.com/DK-Hostmaster/whois-service-specification/tree/5.0) |
 | WHOIS API Service version      | [4.0.0](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-400-of-the-whois-api-service)   | [4.0.0](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-400-of-the-whois-api-service) |
 | WHOIS API Service revision     | [4.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/tree/4.2)                                                    | [4.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/tree/4.2) |
+
+:arrow_heading_down: indicates an instance is falling behind
