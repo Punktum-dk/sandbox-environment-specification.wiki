@@ -25,7 +25,7 @@ This Wiki is aimed at documenting the sandbox environment offered by DK Hostmast
 | SB Specification revision      | [5.1](https://github.com/DK-Hostmaster/sb-service-specification/tree/5.1)                                                            | N/A |
 | WHOIS Service version          | [5.0.1](https://github.com/DK-Hostmaster/whois-service-specification/wiki/Release-Notes#release-501-of-the-whois-service)            | [5.0.1](https://github.com/DK-Hostmaster/whois-service-specification/wiki/Release-Notes#release-501-of-the-whois-service) |
 | WHOIS Specification revision   | [5.0](https://github.com/DK-Hostmaster/whois-service-specification/tree/5.0)                                                         | [5.0](https://github.com/DK-Hostmaster/whois-service-specification/tree/5.0) |
-| WHOIS API Service version      | [4.0.0](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-400-of-the-whois-api-service)   | [4.0.0](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-400-of-the-whois-api-service) |
+| WHOIS API Service version      | [4.0.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-402-of-the-whois-api-service)   | [4.0.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-402-of-the-whois-api-service) |
 | WHOIS API Service revision     | [4.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/tree/4.2)                                                    | [4.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/tree/4.2) |
 
 :arrow_heading_down: indicates a service/component version is falling behind
